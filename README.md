@@ -8,7 +8,7 @@
 
 <h2>Quotes</h2>
 
-<img src="https://quote-tau-one.vercel.app/api"/>
+<img src="https://quoted-omega.vercel.app/api"/>
 
 <h3 align="left">Languages and Tools:</h3>
 
