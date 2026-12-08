@@ -6,6 +6,9 @@
 
 [My Website](https://ubg47.github.io/)
 
+<h2>Random Quote</h2>
+
+<img src="https://ubg47.github.io/Quotes/api/quote-18.svg" />
 
 <h3 align="left">Languages and Tools:</h3>
 
