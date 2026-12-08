@@ -6,9 +6,6 @@
 
 [My Website](https://ubg47.github.io/)
 
-<h2>Quotes</h2>
-
-![Jokes Card](https://quoted-omega.vercel.app/api)
 
 <h3 align="left">Languages and Tools:</h3>
 
