@@ -8,7 +8,7 @@
 
 <h2>Quotes</h2>
 
-![Jokes Card](https://readme-jokes.vercel.app/api)
+![Jokes Card](https://quoted-omega.vercel.app/api)
 
 <h3 align="left">Languages and Tools:</h3>
 
