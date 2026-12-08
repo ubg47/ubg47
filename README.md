@@ -4,7 +4,7 @@
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=979797&width=435&lines=I+unblock+games+using+html!;Please+visit+my+website!+%F0%9F%91%87" alt="Typing SVG" /></a>
 
-[My Website](https://ubg47.github.io/)
+<h3><a href="https://ubg47.github.io/">My Website</a></h3>
 
 <h2>Random Quote</h2>
 
