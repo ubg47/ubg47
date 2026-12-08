@@ -1,16 +1,21 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm ubg47</h1>
 
-<!--
-**ubg47/ubg47** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">HTML | CSS | JavaScript</p>
 
-Here are some ideas to get you started:
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=979797&width=435&lines=I+unblock+games+using+html!;Please+visit+my+website!+%F0%9F%91%87" alt="Typing SVG" /></a>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[My Website](https://ubg47.github.io/)
+
+<h2>Quotes</h2>
+
+<img src="https://quote-tau-one.vercel.app/api" alt="f" />
+
+<h3 align="left">Languages and Tools:</h3>
+
+![Build Status](https://img.shields.io/badge/uses-HTML-orange?logo=html5&label=Uses)
+
+![Build Status](https://img.shields.io/badge/uses-CSS-blue?logo=css&label=Uses)
+
+![Build Status](https://img.shields.io/badge/uses-JavaScript-yellow?logo=javascript&label=Uses)
+
+[Inspo](https://github.com/tgcofficial)
