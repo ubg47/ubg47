@@ -9,7 +9,7 @@
 <h2>Bible Verse</h2>
 
 
-<img src="https://ubg47.github.io/verse/christmas-quote.svg" alt="quote" />
+<img src="https://ubg47.github.io/verse/NEWchristmas-quote.svg" alt="quote" />
 
 
 <h3 align="left">Languages and Tools:</h3>
