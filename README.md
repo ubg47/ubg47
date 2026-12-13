@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm ubg47</h1>
 
-<p align="center">HTML | CSS | JavaScript</p>
+<p align="center">HTML | CSS | JavaScript | Christian</p>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=979797&width=435&lines=I+unblock+games+using+html!;Please+visit+my+website!+%F0%9F%91%87" alt="Typing SVG" /></a>
 
