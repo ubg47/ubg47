@@ -8,7 +8,9 @@
 
 <h2>Random Quote</h2>
 
-<img src="https://ubg47.github.io/api/quote-18.svg" />
+
+![Bible Verse](https://verse1-delta.vercel.app/api/verse)
+
 
 <h3 align="left">Languages and Tools:</h3>
 
