@@ -6,10 +6,10 @@
 
 <h3><a href="https://ubg47.github.io/">My Website</a></h3>
 
-<h2>Random Quote</h2>
+<h2>Bible Verse</h2>
 
 
-![Bible Verse](https://verse1-delta.vercel.app/api/verse)
+<img src="https://ubg47.github.io/verse/christmas-quote.svg" alt="quote" />
 
 
 <h3 align="left">Languages and Tools:</h3>
